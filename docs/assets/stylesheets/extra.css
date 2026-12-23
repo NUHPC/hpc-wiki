@@ -132,3 +132,20 @@
   .wiki-variant-nav { display: flex; }
   .wiki-variant-nav a { flex: 1; text-align: center; }
 }
+/* Более компактное левое меню на компьютерах */
+@media screen and (min-width: 76.25em) {
+  .md-sidebar--primary {
+    width: 9rem;
+  }
+ .md-grid {
+    max-width: 80rem;
+  }
+  .md-sidebar--primary .md-sidebar__inner {
+    width: 100%;
+  }
+
+  /* Уменьшаем промежуток между меню и статьёй */
+  .md-content > .md-content__inner {
+    margin-left: 0.6rem;
+  }
+}
